@@ -1,0 +1,2 @@
+# Lovable-Project
+Budget Buddy AI is a web app that tracks expenses, analyzes spending, and provides AI-driven financial insights.
